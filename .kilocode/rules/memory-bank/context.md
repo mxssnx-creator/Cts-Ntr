@@ -74,3 +74,4 @@ The foundation is ready. Next steps for feature implementation:
 - 2026-03-28: Created API test endpoint for database connectivity verification
 - 2026-03-28: Implemented automatic database initialization on application startup
 - 2026-03-28: Added proper migration files and meta journal for drizzle-orm compatibility
+- 2026-12-18 · Offline multi-timeframe research suite and cost checks in shared/cts-trend-breakout/ADAPTIVE.md. Trading defaults unchanged.
